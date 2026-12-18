@@ -236,8 +236,7 @@ function inverterNomes(nome, sobrenome) {
       ultimoNome === "Neto" ||
       ultimoNome === "Junior" ||
       ultimoNome === "Sobrinho" ||
-      ultimoNome === "Júnior" ||
-      ultimoNome.includes("-")
+      ultimoNome === "Júnior"
     ) {
       const nomeDoMeio = sobreNomeArray.slice(0, -2).join(" ");
       const nomePenultimo = sobreNomeArray[sobreNomeArray.length - 2];
