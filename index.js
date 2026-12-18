@@ -228,6 +228,8 @@ function inverterNomes(nome, sobrenome) {
     const sobreNomeArray = sobrenome.split(" "); // pega a string digitada no sobrenome e divide em varias strings dentro de uma array
     const ultimoNome = sobreNomeArray[sobreNomeArray.length - 1]; //seleciona a ultima string da array criada acima
 
+    if(!ultimoNome) ultimoNome = sobrenome
+    
     if (
       //verifica se a ultima string contem alguma das regras abaixo, e caso possitivo o nome invertido vai ter 2 nomes antes da "," ao inves de 1 nome apenas
       ultimoNome === "Filho" ||
